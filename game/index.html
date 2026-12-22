@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltwind Speedway — a seaside kart racer</title>
+<meta name="description" content="Race five rival karts over three laps of a sunset harbour circuit. Drift the bends, grab item boxes, and cross the finish first.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <div class="frame">
+    <canvas id="game" width="1280" height="720" aria-label="Saltwind Speedway kart racing game"></canvas>
+    <div class="scanlines" aria-hidden="true"></div>
+  </div>
+  <footer class="controls" aria-label="Controls">
+    <span><kbd>↑</kbd><kbd>W</kbd> accelerate</span>
+    <span><kbd>↓</kbd><kbd>S</kbd> brake</span>
+    <span><kbd>←</kbd><kbd>→</kbd> steer</span>
+    <span><kbd>Shift</kbd> drift</span>
+    <span><kbd>Space</kbd> use item</span>
+    <span><kbd>P</kbd> pause</span>
+    <span><kbd>R</kbd> restart</span>
+    <span><kbd>M</kbd> mute</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
